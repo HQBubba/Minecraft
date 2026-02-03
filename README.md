@@ -1,2 +1,2 @@
 # Minecraft
-My minecraft AI projects made by firebase
+My minecraft AI projects
